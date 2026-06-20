@@ -26,9 +26,9 @@ To test Gmail Compose Email functionality.
 * Recipient Validation
 * Subject Validation
 * Email Body Validation
-
-* Author: Aakash Ahire
-Role Applied: QA Manual Tester
-Assignment: Gmail Compose Functionality Testing
 * Send Email Functionality
 * Draft Functionality
+  
+Author: Aakash Ahire
+Role Applied: QA Manual Tester
+Assignment: Gmail Compose Functionality Testing
